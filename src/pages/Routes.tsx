@@ -10,7 +10,7 @@ const router = createBrowserRouter([
     element: <MenuPage />,
   },
   {
-    path: '/detail',
+    path: '/detail/:id',
     element: <DetailPage />,
   },
   {
@@ -18,7 +18,7 @@ const router = createBrowserRouter([
     element: <CartPage />,
   },
   {
-    path: '/order-complete',
+    path: '/order-complete/:orderId',
     element: <OrderCompletePage />,
   },
   {
