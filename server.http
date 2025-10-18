@@ -1,0 +1,42 @@
+### 카테고리 목록 가져오기
+GET http://localhost:5173/api/catalog/categories
+
+### 상품 목록 가져오기
+GET http://localhost:5173/api/catalog/items
+
+### 상품 상세정보 가져오기
+GET http://localhost:5173/api/catalog/items/1
+
+### 옵션 목록 가져오기
+GET http://localhost:5173/api/catalog/options
+
+### 주문하기
+POST http://localhost:5173/api/orders
+content-type: application/json
+
+{
+  "totalPrice": 5000,
+  "items": [
+    {
+      "itemId": 1,
+      "quantity": 1,
+      "options": [
+        {
+          "optionId": 1,
+          "labels": ["HOT"]
+        },
+        {
+          "optionId": 2,
+          "labels": ["연하게"]
+        },
+        {
+          "optionId": 3,
+          "labels": ["설탕시럽 추가", "바닐라 시럽 추가"]
+        }
+      ]
+    }
+  ]
+}
+
+### 주문 가져오기
+GET http://localhost:5173/api/orders/ce1f6613f0bb0aa2c1e0f70f
